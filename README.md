@@ -2,7 +2,7 @@
 
 把过去 24 小时的 AI 动态整理成一份能追到原文的中文简报。你可以只扫一眼快讯，也可以把完整文字留着查，通勤时听几分钟精选。
 
-**[下载 Muse-V5.10.zip](https://github.com/chronosiii1124-collab/curated-news-briefing/releases/download/v0.5.10-beta.3/Muse-V5.10.zip)** · [查看 Beta 3 发布说明](https://github.com/chronosiii1124-collab/curated-news-briefing/releases/tag/v0.5.10-beta.3) · [阅读 Skill](curated-news-briefing/SKILL.md)
+**[下载 Muse-V5.10-MIT.zip](https://github.com/chronosiii1124-collab/curated-news-briefing/releases/download/v0.5.10-beta.3/Muse-V5.10-MIT.zip)** · [查看 Beta 3 发布说明](https://github.com/chronosiii1124-collab/curated-news-briefing/releases/tag/v0.5.10-beta.3) · [阅读 Skill](curated-news-briefing/SKILL.md) · [MIT 许可证](LICENSE)
 
 这是为 Muse 编写的非官方 Skill。首次使用不需要建来源库、填偏好或开通订阅。
 
@@ -59,7 +59,7 @@ muse skills install ./curated-news-briefing --scope user
 
 ## 检查与反馈
 
-从本仓库源码目录运行下列离线检查。发布 ZIP 只含 Skill 和运行脚本，测试在仓库的 [tests](tests) 目录里。
+从本仓库源码目录运行下列离线检查。推荐的 ZIP 包含 Skill、运行脚本和 MIT 许可证，测试在仓库的 [tests](tests) 目录里。
 
 ```sh
 python3 -B -m unittest discover -s tests
@@ -67,3 +67,7 @@ python3 -B curated-news-briefing/scripts/collect.py --list
 ```
 
 采集会访问公开站点，运行目录可能包含检索结果、笔记和音频。请把它留在本地私有目录。如果发现漏报、错链或热度误判，欢迎[提交问题](https://github.com/chronosiii1124-collab/curated-news-briefing/issues/new)，附上版本、时区、时间范围、公开原文和预期结果即可。请勿上传完整对话、账号信息或原始运行目录。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)，允许使用、修改、分发和商用。复制全部或实质性部分时，请保留版权声明和许可声明。推荐下载包已内附 `LICENSE`。
