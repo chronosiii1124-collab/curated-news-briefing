@@ -1,0 +1,26 @@
+# Local tools and Python
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
+
+# Generated packages and local briefing data
+*.zip
+*.mp3
+*.m4a
+*.wav
+dist/
+out/
+runs/
+briefing-state/
+config.json
+state.json
+sources.json
+events.txt
+run.json
+audit.json
+revisit.txt
+*-plan.txt
